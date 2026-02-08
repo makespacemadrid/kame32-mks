@@ -127,10 +127,24 @@ String gamepad_html = R"rawliteral(
         .btn4 {top: 130px;left: 0px;}
         .btn5 {top: 100px;left: 75px;}
         .btn6 {top: 90px;left: 150px;}
+
+        .wifi-link {
+            position: fixed;
+            top: 12px;
+            right: 12px;
+            padding: 8px 12px;
+            background: #222;
+            border: 1px solid #444;
+            border-radius: 8px;
+            color: #fff;
+            text-decoration: none;
+            font-size: 14px;
+        }
     </style>
     <meta name="viewport" content="initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 </head>
 <body>
+    <a class="wifi-link" href="/wifi">WiFi</a>
     <div id="top-area">
         <div id="joystick-area">
             <div id="stick">
